@@ -93,7 +93,7 @@ export default function TrainingView({ locale }: { locale: Locale }) {
               </p>
               <MagneticHover>
                 <a
-                  href="https://v-power-jobs-production.up.railway.app/"
+                  href="https://jobs.v-power-tuning.com/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white px-10 py-4 rounded-lg font-bold text-lg transition-all"
